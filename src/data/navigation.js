@@ -3,14 +3,12 @@ export const navigation = [
     label: "O czasopiśmie",
      path: "/",
     children: [
+      { label: "Misja i zakres", path: "/journal/policy#misja-i-zakres" },
       { label: "Profil naukowy", path: "/journal/profile" },
       { label: "Zespół redakcyjny", path: "/journal/editorial-team" },
       { label: "Rada naukowa", path: "/journal/scientific-board" },
+      { label: "Polityka czasopisma", path: "/journal/policy" },
     ],
-  },
-  {
-    label: "Polityka czasopisma",
-    path: "/journal/policy",
   },
   {
     label: "Archiwum",

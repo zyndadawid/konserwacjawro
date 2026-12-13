@@ -8,8 +8,9 @@ export default function EditorialTeam() {
 
       <article className="profile-grid">
         {editorialTeamData.map((member) => (
-          <div className="profile-member" key={member.name}>
+          <div className="profile-member editorial-member" key={member.name}>
             {/* <img src={member.photo} alt={member.name}/> */}
+            <p className="editorial-role">{member.role}</p>
             <h2>{member.name}</h2>
             <p>{member.description}</p>
           </div>

@@ -4,8 +4,9 @@ export const footer = {
   email: "konserwacjawro@asp.wroc.pl",
   copyright: "© 2026 KonserwacjaWRO",
   links: [
-    { label: "Archiwum", path: "/archive" },
-    { label: "Dla autorów", path: "/authors" },
+    { label: "Polityka czasopisma", path: "/journal/policy" },
+    { label: "Archiwum", path: "/archive/issue-3-2026" },
+    { label: "Dla autorów", path: "/authors/guidelines" },
     { label: "Kontakt", path: "/contact" },
   ],
 };

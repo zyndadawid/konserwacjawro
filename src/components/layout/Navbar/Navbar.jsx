@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { NavLink, useLocation } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import { navigation } from "../../../data/navigation";
 import logo from "../../../assets/kw-logo.svg";
 import "./navbar.css";
@@ -10,8 +10,17 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState(null);
 
+  const isChildActive = (path) => {
+    const [pathname, hash = ""] = path.split("#");
+    return (
+      (pathname === location.pathname ||
+        (pathname === "/journal/profile" && location.pathname === "/")) &&
+      (hash ? `#${hash}` === location.hash : !location.hash)
+    );
+  };
+
   const isDropDownActive = (children) =>
-    children.some((child) => child.path === location.pathname);
+    children.some((child) => isChildActive(child.path));
 
   const linkClass = ({ isActive }) =>
     isActive ? "nav-link active" : "nav-link";
@@ -76,14 +85,15 @@ export default function Navbar() {
 
                 <div className="dropdown-menu">
                   {item.children.map((child) => (
-                    <NavLink
+                    <Link
                       key={child.path}
                       to={child.path}
-                      className="dropdown-link"
+                      className={`dropdown-link${isChildActive(child.path) ? " active" : ""}`}
+                      aria-current={isChildActive(child.path) ? "page" : undefined}
                       onClick={closeMenu}
                     >
                       {child.label}
-                    </NavLink>
+                    </Link>
                   ))}
                 </div>
               </div>

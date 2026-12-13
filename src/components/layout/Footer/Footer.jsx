@@ -8,9 +8,9 @@ export default function Footer() {
       <div className="container footer-inner">
         <div className="footer-block">
           <h4>{footer.journal}</h4>
-          <NavLink to={footer.institution.url} className="footer-link">
+          <a href={footer.institution.url} className="footer-link">
             {footer.institution.name}
-          </NavLink>
+          </a>
         </div>
 
         <div className="footer-block">

@@ -215,3 +215,30 @@
   outline: 2px solid currentColor;
   outline-offset: 4px;
 }
+
+.editorial-member {
+  padding: 24px 0;
+  border-bottom: 1px solid #e6e6e6;
+  overflow-wrap: anywhere;
+}
+
+.editorial-member .editorial-role {
+  margin: 0 0 8px;
+  font-weight: 600;
+}
+
+.editorial-member h2 {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.editorial-member p {
+  max-width: 75ch;
+  margin: 0;
+  line-height: 1.6;
+}
+
+#misja-i-zakres {
+  scroll-margin-top: 24px;
+}

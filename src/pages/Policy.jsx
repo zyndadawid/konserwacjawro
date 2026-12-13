@@ -1,7 +1,19 @@
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import PublicationEthics from "./PublicationEthics";
 import "./pages.css";
 
 export default function Policy() {
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash === "#misja-i-zakres") {
+      document.getElementById("misja-i-zakres")?.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [location.hash, location.key]);
+
   return (
     <main className="page policy-page">
       <h1 className="page-title">Polityka czasopisma</h1>
@@ -11,7 +23,7 @@ export default function Policy() {
       <p>
         Polityka czasopisma określa podstawowe zasady funkcjonowania periodyku, cele wydawnicze oraz obowiązki autorów, recenzentów i członków redakcji. Jej celem jest zapewnienie wysokiej jakości publikowanych materiałów oraz wspieranie rozwoju badań nad dziedzictwem kulturowym związanym ze szkłem, ceramiką i witrażami.
       </p>
-      <h2>Misja i zakres</h2>
+      <h2 id="misja-i-zakres">Misja i zakres</h2>
       <p>
         Misją czasopisma <strong>„KonserwacjaWRO. Szkło. Witraż. Ceramika”</strong> jest upowszechnianie wyników badań naukowych oraz wymiana doświadczeń z zakresu historii, technologii, konserwacji i restauracji szkła, ceramiki i witraży. Czasopismo stanowi forum współpracy badaczy, konserwatorów-restauratorów dzieł sztuki, muzealników, technologów, artystów oraz przedstawicieli innych dyscyplin zajmujących się ochroną i interpretacją dziedzictwa kulturowego.
       </p>

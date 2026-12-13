@@ -148,7 +148,8 @@ body {
 
 /* Desktop dropdown interaction */
 
-@media (min-width: 769px) {
+@media (min-width: 891px) {
+  .dropdown.dropdown-open .dropdown-menu,
   .dropdown:hover .dropdown-menu,
   .dropdown:focus-within .dropdown-menu {
     display: block;
@@ -274,4 +275,10 @@ body {
     flex-shrink: 0;
     margin-left: 16px;
   }
+}
+
+.dropdown-link.active {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
