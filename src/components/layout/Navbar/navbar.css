@@ -50,6 +50,14 @@ body {
   flex-wrap: wrap;
 }
 
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  min-width: 0;
+}
+
 .nav-item {
   position: relative;
   display: flex;
@@ -58,7 +66,8 @@ body {
 
 /* Both links and dropdown buttons */
 
-.nav-link {
+.nav-link,
+.language-switcher button {
   display: inline-flex;
   align-items: center;
   box-sizing: border-box;
@@ -95,7 +104,8 @@ body {
   position: relative;
 }
 
-.nav-link.active::after {
+.nav-link.active::after,
+.language-switcher button[aria-pressed="true"]::after {
   content: "";
   position: absolute;
   left: 0;
@@ -149,9 +159,7 @@ body {
 /* Desktop dropdown interaction */
 
 @media (min-width: 891px) {
-  .dropdown.dropdown-open .dropdown-menu,
-  .dropdown:hover .dropdown-menu,
-  .dropdown:focus-within .dropdown-menu {
+  .dropdown.dropdown-open .dropdown-menu {
     display: block;
   }
 }
@@ -211,6 +219,8 @@ body {
     padding-top: 10px;
     padding-bottom: 16px;
   }
+
+  .nav-links { flex-direction: column; align-items: stretch; gap: 0; width: 100%; }
 
   .nav-item {
     display: block;
@@ -283,9 +293,13 @@ body {
   text-underline-offset: 4px;
 }
 
-.language-switcher { display: flex; gap: 4px; margin-left: auto; padding-left: 12px; flex-shrink: 0; }
-.language-switcher button { font: inherit; font-size: 13px; padding: 6px 8px; background: transparent; color: #222; border: 1px solid transparent; cursor: pointer; }
-.language-switcher button[aria-pressed="true"] { border-color: #866f3f; font-weight: 600; }
+/* Separate trailing control; fixed button widths prevent selection weight shifts. */
+.language-switcher { display: flex; gap: 4px; margin-left: auto; flex-shrink: 0; }
+.language-switcher button { position: relative; width: 32px; justify-content: center; }
+.language-switcher button[aria-pressed="true"] { font-weight: 600; }
 .language-switcher button:disabled { opacity: .45; cursor: default; }
-.language-switcher button:focus-visible { outline: 2px solid #866f3f; outline-offset: 2px; }
-@media (max-width: 400px) { .menu-toggle { margin-left: 4px; } .language-switcher { padding-left: 4px; } }
+.language-switcher button:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
+@media (max-width: 890px) {
+  .language-switcher { margin-top: 10px; }
+  .language-switcher button[aria-pressed="true"]::after { bottom: 0; }
+}
