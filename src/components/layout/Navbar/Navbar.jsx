@@ -1,3 +1,5 @@
+import { useTranslation } from "react-i18next";
+import LanguageSwitcher from "../../i18n/LanguageSwitcher";
 import { useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { navigation } from "../../../data/navigation";
@@ -6,6 +8,7 @@ import "./navbar.css";
 
 export default function Navbar() {
   const location = useLocation();
+  const { t } = useTranslation();
 
   const [menuOpen, setMenuOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState(null);
@@ -42,10 +45,11 @@ export default function Navbar() {
             <img src={logo} alt="KonserwacjaWRO" className="navbar-logo" />
           </NavLink>
 
+          <LanguageSwitcher />
           <button
             type="button"
             className="menu-toggle"
-            aria-label={menuOpen ? "Zamknij menu" : "Otwórz menu"}
+            aria-label={t(menuOpen ? "menu.close" : "menu.open")}
             aria-expanded={menuOpen}
             aria-controls="main-navigation"
             onClick={() => setMenuOpen((prev) => !prev)}
@@ -60,26 +64,26 @@ export default function Navbar() {
       <nav
         id="main-navigation"
         className={`navbar-bottom ${menuOpen ? "menu-open" : ""}`}
-        aria-label="Nawigacja główna"
+        aria-label={t("menu.main")}
       >
         <div className="container nav-inner">
           {navigation.map((item) =>
             item.children ? (
               <div
                 className={`nav-item dropdown ${
-                  openDropdown === item.label ? "dropdown-open" : ""
+                  openDropdown === item.id ? "dropdown-open" : ""
                 }`}
-                key={item.label}
+                key={item.id}
               >
                 <button
                   type="button"
                   className={`nav-link dropdown-toggle ${
                     isDropDownActive(item.children) ? "active" : ""
                   }`}
-                  aria-expanded={openDropdown === item.label}
-                  onClick={() => toggleDropdown(item.label)}
+                  aria-expanded={openDropdown === item.id}
+                  onClick={() => toggleDropdown(item.id)}
                 >
-                  {item.label}
+                  {t(item.labelKey)}
                   <span className="dropdown-arrow">⌄</span>
                 </button>
 
@@ -92,7 +96,7 @@ export default function Navbar() {
                       aria-current={isChildActive(child.path) ? "page" : undefined}
                       onClick={closeMenu}
                     >
-                      {child.label}
+                      {t(child.labelKey)}
                     </Link>
                   ))}
                 </div>
@@ -104,7 +108,7 @@ export default function Navbar() {
                   className={linkClass}
                   onClick={closeMenu}
                 >
-                  {item.label}
+                  {t(item.labelKey)}
                 </NavLink>
               </div>
             ),

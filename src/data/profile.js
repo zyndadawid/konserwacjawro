@@ -1,35 +1,42 @@
 export const profileData = [
-    {
-      label: "Rok założenia",
-      value: "2022",
-    },
-    {
-      label: "Status",
-      value: "Aktywne",
-    },
-    {
-      label: "Częstotliwość",
-      value: "Dwurocznik",
-    },
-    {
-      label: "Wersje",
-      value: "Drukowana, elektroniczna",
-    },
-    {
-      label: "Języki",
-      value: "Polski, angielski",
-    },
-    {
-      label: "Opłaty za publikację",
-      value: "Nie",
-    },
-    {
-      label: "Typ",
-      value: "Naukowe",
-    },
-    {
-      label: "Dyscyplina",
-      value:
-        "Sztuki plastyczne i konserwacja dzieł sztuki; nauki o sztuce",
-    },
-  ];
+  {
+    "id": "founded",
+    "labelKey": "profile.founded",
+    "value": "2022"
+  },
+  {
+    "id": "status",
+    "labelKey": "profile.status",
+    "valueKey": "profile.status"
+  },
+  {
+    "id": "frequency",
+    "labelKey": "profile.frequency",
+    "valueKey": "profile.frequency"
+  },
+  {
+    "id": "formats",
+    "labelKey": "profile.formats",
+    "valueKey": "profile.formats"
+  },
+  {
+    "id": "languages",
+    "labelKey": "profile.languages",
+    "valueKey": "profile.languages"
+  },
+  {
+    "id": "fees",
+    "labelKey": "profile.fees",
+    "valueKey": "profile.fees"
+  },
+  {
+    "id": "type",
+    "labelKey": "profile.type",
+    "valueKey": "profile.type"
+  },
+  {
+    "id": "discipline",
+    "labelKey": "profile.discipline",
+    "valueKey": "profile.discipline"
+  }
+];

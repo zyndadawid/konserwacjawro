@@ -1,0 +1,772 @@
+{
+  "editorialTeam.person-001.description": "konserwator-restaurator dzieł sztuki, Katedra Konserwacji i Restauracji Ceramiki i Szkła, Wydział Ceramiki i Szkła, Akademia Sztuk Pięknych im. Eugeniusza Gepperta we Wrocławiu",
+  "editorialTeam.person-001.role": "Redaktor Naczelny",
+  "editorialTeam.person-002.description": "historyk sztuki, Katedra Konserwacji i Restauracji Ceramiki i Szkła, Wydział Ceramiki i Szkła, Akademia Sztuk Pięknych im. Eugeniusza Gepperta we Wrocławiu",
+  "editorialTeam.person-002.role": "Redaktor Naukowa",
+  "editorialTeam.person-003.description": "historyk sztuki, Warszawa",
+  "editorialTeam.person-003.role": "Redaktor tekstów",
+  "scientificBoardData.person-004.description": "Muzeum Narodowe we Wrocławiu",
+  "scientificBoardData.person-005.description": "Instytut Chemii i Techniki Jądrowej, Warszawa",
+  "scientificBoardData.person-006.description": "radca, Ministerstwo Kultury i Dziedzictwa Narodowego",
+  "scientificBoardData.person-007.description": "Lviv Polytechnic National University",
+  "section.issue-1-2022.introduction.title": "",
+  "article.introduction-2022.title": "Wstęp",
+  "article.introduction-2022.abstract": "",
+  "article.introduction-2022.keywords": [],
+  "section.issue-1-2022.cultural-historical-studies.title": "I. Studia kulturowo-historyczne",
+  "article.ikonografia-szkla-w-warsztacie-konserwatora.title": "Ikonografia szkła w warsztacie konserwatora",
+  "article.ikonografia-szkla-w-warsztacie-konserwatora.abstract": "",
+  "article.ikonografia-szkla-w-warsztacie-konserwatora.keywords": [],
+  "article.slaskie-dioramy-szklane-w-zbiorach-muzeum-narodowego-we-wroclawiu-historia-i-technika.title": "Śląskie dioramy szklane w zbiorach Muzeum Narodowego we Wrocławiu. Historia i technika",
+  "article.slaskie-dioramy-szklane-w-zbiorach-muzeum-narodowego-we-wroclawiu-historia-i-technika.abstract": "",
+  "article.slaskie-dioramy-szklane-w-zbiorach-muzeum-narodowego-we-wroclawiu-historia-i-technika.keywords": [],
+  "article.witraze-adolpha-seilera-w-borku-wielkopolskim.title": "Witraże Adolpha Seilera w Borku Wielkopolskim - studium procesu degradacji pewnej idei",
+  "article.witraze-adolpha-seilera-w-borku-wielkopolskim.abstract": "",
+  "article.witraze-adolpha-seilera-w-borku-wielkopolskim.keywords": [],
+  "article.odrodzenie-sztuki-witrazu-na-przelomie-xviii-i-xix-wieku.title": "Odrodzenie sztuki witrażu na przełomie XVIII i XIX wieku*",
+  "article.odrodzenie-sztuki-witrazu-na-przelomie-xviii-i-xix-wieku.abstract": "",
+  "article.odrodzenie-sztuki-witrazu-na-przelomie-xviii-i-xix-wieku.keywords": [],
+  "section.issue-1-2022.conservation-research.title": "II. Prezentacja badań i realizacji konserwatorskich",
+  "article.dziewietnastowieczne-lustra-weneckie.title": "Dziewiętnastowieczne lustra weneckie – zagadnienia historyczne, technologiczne i badawczo-konserwatorskie",
+  "article.dziewietnastowieczne-lustra-weneckie.abstract": "",
+  "article.dziewietnastowieczne-lustra-weneckie.keywords": [],
+  "article.konserwacja-i-restauracja-xix-wiecznego-witraza-z-przedstawieniem-matki-boskiej.title": "Konserwacja i restauracja XIX-wiecznego witraża z przedstawieniem Matki Boskiej, autorstwa Wrocławskiego Instytutu Witrażowego Adolpha Seilera, z kościoła pw. św. Marcina w Krzelowie",
+  "article.konserwacja-i-restauracja-xix-wiecznego-witraza-z-przedstawieniem-matki-boskiej.abstract": "",
+  "article.konserwacja-i-restauracja-xix-wiecznego-witraza-z-przedstawieniem-matki-boskiej.keywords": [],
+  "section.issue-1-2022.conservation-theory.title": "III. Teoria konserwacji",
+  "article.badania-odpornosci-na-swiatlo-wybranych-farb-akrylowych.title": "Badania odporności na światło wybranych farb akrylowych",
+  "article.badania-odpornosci-na-swiatlo-wybranych-farb-akrylowych.abstract": "",
+  "article.badania-odpornosci-na-swiatlo-wybranych-farb-akrylowych.keywords": [],
+  "article.standaryzacja-procedur.title": "Standaryzacja procedur w zakresie konserwacji i restauracjiszkła archeologicznego",
+  "article.standaryzacja-procedur.abstract": "",
+  "article.standaryzacja-procedur.keywords": [],
+  "section.issue-1-2022.reports.title": "IV. Relacje",
+  "article.relacja-z-wystawy-pokonkursowej-najlepsze-dyplomy.title": "Relacja z Wystawy Pokonkursowej „Najlepsze dyplomy na kierunku Konserwacja i Restauracja Dzieł Sztuki w Polsce”",
+  "article.relacja-z-wystawy-pokonkursowej-najlepsze-dyplomy.abstract": "",
+  "article.relacja-z-wystawy-pokonkursowej-najlepsze-dyplomy.keywords": [],
+  "article.rownoleglosc-i-rownowaga-swiatow-beaty-mak-soboty.title": "Równoległość i równowaga światów Beaty Mak-Soboty w Galerii „Neon” „Światy równoległe – equlibrium””",
+  "article.rownoleglosc-i-rownowaga-swiatow-beaty-mak-soboty.abstract": "",
+  "article.rownoleglosc-i-rownowaga-swiatow-beaty-mak-soboty.keywords": [],
+  "article.inne-spojrzenia.title": "„Inne Spojrzenia” – relacja z wernisażu prac Magdaleny i Marcina Czeskich",
+  "article.inne-spojrzenia.abstract": "",
+  "article.inne-spojrzenia.keywords": [],
+  "article.eksperymenty.title": "„Eksperymenty” Sztuka szkła jako laboratorium badawcze",
+  "article.eksperymenty.abstract": "",
+  "article.eksperymenty.keywords": [],
+  "article.szklo-mlodych.title": "„Szkło Młodych – Reaktywacja”",
+  "article.szklo-mlodych.abstract": "",
+  "article.szklo-mlodych.keywords": [],
+  "section.issue-1-2022.reviews.title": "V. Recenzje",
+  "article.kod-ceramiki.title": "KOD CERAMIKI wystawa w galerii Dizajn BWA we Wrocławiu",
+  "article.kod-ceramiki.abstract": "",
+  "article.kod-ceramiki.keywords": [],
+  "article.szklany-szlak.title": "Szklany szlak. Recenzja przewodnika S. Żelasko Szlak szkła na polsko-czeskim pograniczu",
+  "article.szklany-szlak.abstract": "",
+  "article.szklany-szlak.keywords": [],
+  "section.issue-1-2022.chronicle.title": "VI. Kronika",
+  "article.badania-terenowe-witrazy-pomorza.title": "Badania terenowe witraży Pomorza Zachodniego – z zamiłowania do opieki nad zabytkami",
+  "article.badania-terenowe-witrazy-pomorza.abstract": "",
+  "article.badania-terenowe-witrazy-pomorza.keywords": [],
+  "section.issue-2-2024.introduction.title": "",
+  "article.wstep-2024.title": "Wstęp",
+  "article.wstep-2024.abstract": "",
+  "article.wstep-2024.keywords": [],
+  "section.issue-2-2024.cultural-historical-studies.title": "I. Studia kulturowo-historyczne",
+  "article.w-poszukiwaniu-oryginalu.title": "W poszukiwaniu oryginału. Witraże średniowieczne ze zbiorów Muzeum Okręgowego w Toruniu",
+  "article.w-poszukiwaniu-oryginalu.abstract": "",
+  "article.w-poszukiwaniu-oryginalu.keywords": [],
+  "article.manganem-malowane.title": "Manganem malowane. Holenderskie kafle o tematyce biblijnej w kolegiacie w Pułtusku*",
+  "article.manganem-malowane.abstract": "",
+  "article.manganem-malowane.keywords": [],
+  "article.walerian-krycinski-jako-odnowiciel.title": "Walerian Kryciński jako odnowiciel ceramicznych tradycji Pokucia",
+  "article.walerian-krycinski-jako-odnowiciel.abstract": "",
+  "article.walerian-krycinski-jako-odnowiciel.keywords": [],
+  "article.artysta-w-petli-czasu.title": "Artysta w pętli czasu. Szkice o twórczości Waltera Sutkowskiego (1890—1983)",
+  "article.artysta-w-petli-czasu.abstract": "",
+  "article.artysta-w-petli-czasu.keywords": [],
+  "section.issue-2-2024.conservation-research.title": "II. Prezentacja badań i realizacji konserwatorskich",
+  "article.historyczne-i-nowoczesne-techniki-zlocenia-szkla.title": "Historyczne i nowoczesne techniki złocenia szkła",
+  "article.historyczne-i-nowoczesne-techniki-zlocenia-szkla.abstract": "",
+  "article.historyczne-i-nowoczesne-techniki-zlocenia-szkla.keywords": [],
+  "article.ferrum-divisorium-mnicha-teofila.title": "Ferrum divisorium mnicha Teofila. Próba zrekonstruowania warsztatu średniowiecznego witrażysty",
+  "article.ferrum-divisorium-mnicha-teofila.abstract": "",
+  "article.ferrum-divisorium-mnicha-teofila.keywords": [],
+  "article.rokokowy-zyrandol-z-palacu-krolewskiego-we-wroclawiu.title": "Rokokowy żyrandol z Pałacu Królewskiego we Wrocławiu. Prace badawcze i konserwatorsko-restauratorskie w zarysie",
+  "article.rokokowy-zyrandol-z-palacu-krolewskiego-we-wroclawiu.abstract": "",
+  "article.rokokowy-zyrandol-z-palacu-krolewskiego-we-wroclawiu.keywords": [],
+  "article.problematyka-konserwatorska-ceramicznej-elewacji-domu-handlowego-renoma.title": "Problematyka konserwatorska ceramicznej elewacji domu handlowego Renoma",
+  "article.problematyka-konserwatorska-ceramicznej-elewacji-domu-handlowego-renoma.abstract": "",
+  "article.problematyka-konserwatorska-ceramicznej-elewacji-domu-handlowego-renoma.keywords": [],
+  "section.issue-2-2024.conservation-theory.title": "III. Teoria konserwacji",
+  "article.kopia-ceramiki-w-typie-satsuma-technologia-i-realizacja.title": "Kopia ceramiki w typie satsuma — technologia i realizacja",
+  "article.kopia-ceramiki-w-typie-satsuma-technologia-i-realizacja.abstract": "",
+  "article.kopia-ceramiki-w-typie-satsuma-technologia-i-realizacja.keywords": [],
+  "article.identyfikacja-motywu-floralnego-wybrane-problemy.title": "Identyfikacja motywu floralnego — wybrane problemy",
+  "article.identyfikacja-motywu-floralnego-wybrane-problemy.abstract": "",
+  "article.identyfikacja-motywu-floralnego-wybrane-problemy.keywords": [],
+  "article.procedury-postepowania-zwiazane-z-konserwacja.title": "Procedury postępowania związane z konserwacją i restauracją szklanych dzieł sztuki współczesnej1*",
+  "article.procedury-postepowania-zwiazane-z-konserwacja.abstract": "",
+  "article.procedury-postepowania-zwiazane-z-konserwacja.keywords": [],
+  "section.issue-2-2024.reports.title": "IV. Relacje",
+  "article.relacja-z-konkursu-i-wystawy-pokonkursowej-najlepsze-dyplomy.title": "Relacja z Konkursu i Wystawy Pokonkursowej Najlepsze dyplomy na kierunku Konserwacja i Restauracja Dzieł Sztuki w Polsce",
+  "article.relacja-z-konkursu-i-wystawy-pokonkursowej-najlepsze-dyplomy.abstract": "",
+  "article.relacja-z-konkursu-i-wystawy-pokonkursowej-najlepsze-dyplomy.keywords": [],
+  "article.miedzynarodowy-walbrzyski-plener-ceramiczny.title": "Międzynarodowy Wałbrzyski Plener Ceramiczny",
+  "article.miedzynarodowy-walbrzyski-plener-ceramiczny.abstract": "",
+  "article.miedzynarodowy-walbrzyski-plener-ceramiczny.keywords": [],
+  "article.qunszt-w-dazeniu-do-finezji-i-wirtuozerii.title": "Qunszt — w dążeniu do finezji i wirtuozerii",
+  "article.qunszt-w-dazeniu-do-finezji-i-wirtuozerii.abstract": "",
+  "article.qunszt-w-dazeniu-do-finezji-i-wirtuozerii.keywords": [],
+  "article.alchemia-na-dachu-warszawy.title": "Alchemia na dachu Warszawy",
+  "article.alchemia-na-dachu-warszawy.abstract": "",
+  "article.alchemia-na-dachu-warszawy.keywords": [],
+  "article.a-moze-konserwacja-wystawa-pracownikow-i-studentow-katedry-konserwacji-i-restauracji-dziel-sztuki.title": "A może konserwacja? Wystawa pracowników i studentów Katedry Konserwacji i Restauracji Dzieł Sztuki, Wydział Ceramiki i Szkła, ASP we Wrocławiu, Galeria „Debiut”, Państwowe Liceum Sztuk Plastycznych im. Magdaleny Abakanowicz w Gdyni, 16.02.2024—14.03.2024 r.",
+  "article.a-moze-konserwacja-wystawa-pracownikow-i-studentow-katedry-konserwacji-i-restauracji-dziel-sztuki.abstract": "",
+  "article.a-moze-konserwacja-wystawa-pracownikow-i-studentow-katedry-konserwacji-i-restauracji-dziel-sztuki.keywords": [],
+  "section.issue-2-2024.reviews.title": "V. Recenzje",
+  "article.gdyby-niezrealizowane-wizje-nowoczesnego-wroclawia.title": "Gdyby. Niezrealizowane wizje nowoczesnego Wrocławia, Wrocław, Muzeum Architektury, 18.01—28.04.2024",
+  "article.gdyby-niezrealizowane-wizje-nowoczesnego-wroclawia.abstract": "",
+  "article.gdyby-niezrealizowane-wizje-nowoczesnego-wroclawia.keywords": [],
+  "article.recenzja-katalogu-b-banas-szklane-zyciorysy-polskie-projektantki-szkla-1945-2020.title": "Recenzja katalogu B. Banaś Szklane życiorysy. Polskie projektantki szkła (1945—2020)",
+  "article.recenzja-katalogu-b-banas-szklane-zyciorysy-polskie-projektantki-szkla-1945-2020.abstract": "",
+  "article.recenzja-katalogu-b-banas-szklane-zyciorysy-polskie-projektantki-szkla-1945-2020.keywords": [],
+  "section.issue-2-2024.chronicle.title": "VI. Kronika",
+  "article.zajecia-terenowe-katedry-konserwacji-i-restauracji-ceramiki-i-szkla.title": "Zajęcia terenowe Katedry Konserwacji i Restauracji Ceramiki i Szkła, prowadzone w latach 2009—2023 na zamku w Międzylesiu",
+  "article.zajecia-terenowe-katedry-konserwacji-i-restauracji-ceramiki-i-szkla.abstract": "",
+  "article.zajecia-terenowe-katedry-konserwacji-i-restauracji-ceramiki-i-szkla.keywords": [],
+  "section.issue-3-2026.introduction.title": "",
+  "article.introduction-2026.title": "Wstęp",
+  "article.introduction-2026.abstract": "",
+  "article.introduction-2026.keywords": [],
+  "section.issue-3-2026.cultural-historical-studies.title": "I. Studia kulturowo-historyczne",
+  "article.mozaika-problemow.title": "Mozaika problemów. W kwestii pochodzenia i obrzędowego znaczenia czarki ze szkła mozaikowego z grobu „książęcego” I we Wrocławiu-Zakrzowie",
+  "article.mozaika-problemow.abstract": "",
+  "article.mozaika-problemow.keywords": [],
+  "article.o-typologii-witrazy.title": "O typologii witraży",
+  "article.o-typologii-witrazy.abstract": "",
+  "article.o-typologii-witrazy.keywords": [],
+  "article.badania-ceramiki-w-kutach.title": "Badania ceramiki w Kutach w świetle jej typologii od końca XIX do początku XXI wieku",
+  "article.badania-ceramiki-w-kutach.abstract": "",
+  "article.badania-ceramiki-w-kutach.keywords": [],
+  "section.issue-3-2026.conservation-restoration.title": "II. Realizacje konserwatorsko-restauratorskie",
+  "article.rekonstrukcja-i-trwalosc-uzupelnien.title": "Rekonstrukcja i trwałość uzupełnień. Wybrane przykłady konserwacji ceramiki muzealnej ze zbiorów Muzeum – Zamku w Łańcucie",
+  "article.rekonstrukcja-i-trwalosc-uzupelnien.abstract": "",
+  "article.rekonstrukcja-i-trwalosc-uzupelnien.keywords": [],
+  "article.aranzacja-i-konserwacja-trzech-renesansowych-piecow.title": "Aranżacja i konserwacja trzech renesansowych pieców na I piętrze w Kamienicy Krauzowskiej w Krakowie. Edukacyjny przykład procesu reprojektowego",
+  "article.aranzacja-i-konserwacja-trzech-renesansowych-piecow.abstract": "",
+  "article.aranzacja-i-konserwacja-trzech-renesansowych-piecow.keywords": [],
+  "article.konserwacja-i-restauracja-oraz-propozycja-mobilnego-montazu-pieca-kaflowego.title": "Konserwacja i restauracja oraz propozycja mobilnego montażu pieca kaflowego z kamienicy przy ulicy Traugutta 35b we Wrocławiu",
+  "article.konserwacja-i-restauracja-oraz-propozycja-mobilnego-montazu-pieca-kaflowego.abstract": "",
+  "article.konserwacja-i-restauracja-oraz-propozycja-mobilnego-montazu-pieca-kaflowego.keywords": [],
+  "section.issue-3-2026.conservation-research.title": "III. Badania konserwatorskie",
+  "article.konserwacja-i-restauracja-kalamarza-wykonanego-w-technice-palnikowej.title": "Konserwacja i restauracja kałamarza wykonanego w technice palnikowej. Studium zastosowania wybranych żeli utwardzanych promieniowaniem ultrafioletowym",
+  "article.konserwacja-i-restauracja-kalamarza-wykonanego-w-technice-palnikowej.abstract": "",
+  "article.konserwacja-i-restauracja-kalamarza-wykonanego-w-technice-palnikowej.keywords": [],
+  "article.imitacja-szkliwa-na-zabytkowej-cegle.title": "Imitacja szkliwa na zabytkowej cegle. Badania powłok akrylowo-uretanowych i akrylowych w warunkach ekspozycji zewnętrznej",
+  "article.imitacja-szkliwa-na-zabytkowej-cegle.abstract": "",
+  "article.imitacja-szkliwa-na-zabytkowej-cegle.keywords": [],
+  "section.issue-3-2026.communications.title": "IV. Komunikaty",
+  "article.historia-jednego-naczynia.title": "Historia jednego naczynia. Hiszpański dzbanek autorstwa Pabla Picassa",
+  "article.historia-jednego-naczynia.abstract": "",
+  "article.historia-jednego-naczynia.keywords": [],
+  "article.konserwacja-i-restauracja-kolekcji-witrazy.title": "Konserwacja i restauracja kolekcji witraży ze zbiorów Muzeum Architektury we Wrocławiu",
+  "article.konserwacja-i-restauracja-kolekcji-witrazy.abstract": "",
+  "article.konserwacja-i-restauracja-kolekcji-witrazy.keywords": [],
+  "section.issue-3-2026.reports.title": "V. Relacje",
+  "article.cztery-strony.title": "Cztery strony. Mozaika na budynku przy ul. Andrzeja Struga 17 w Łodzi",
+  "article.cztery-strony.abstract": "",
+  "article.cztery-strony.keywords": [],
+  "article.polskie-szklo-artystyczne-w-bratyslawie.title": "Polskie szkło artystyczne w Bratysławie",
+  "article.polskie-szklo-artystyczne-w-bratyslawie.abstract": "",
+  "article.polskie-szklo-artystyczne-w-bratyslawie.keywords": [],
+  "article.lab-oro-2025-ceramicy-w-oronsku.title": "LAB ORO 2025. Ceramicy w Orońsku",
+  "article.lab-oro-2025-ceramicy-w-oronsku.abstract": "",
+  "article.lab-oro-2025-ceramicy-w-oronsku.keywords": [],
+  "article.granice-podobienstwa.title": "Granice podobieństwa. Dwie ontologie formy: Katarzyna Koczyńska-Kielan i Ewa Zawadzka",
+  "article.granice-podobienstwa.abstract": "",
+  "article.granice-podobienstwa.keywords": [],
+  "article.porcelana-jeszcze-inaczej.title": "Porcelana jeszcze Inaczej",
+  "article.porcelana-jeszcze-inaczej.abstract": "",
+  "article.porcelana-jeszcze-inaczej.keywords": [],
+  "article.relacja-z-przebiegu-iii-edycji-konkursu-i-wystawy-pokonkursowej-najlepsze-dyplomy.title": "Relacja z przebiegu III edycji konkursu i wystawy pokonkursowej Najlepsze dyplomy na kierunku Konserwacja i Restauracja Dzieł Sztuki w Polsce oraz towarzyszącej im konferencji, Uniwersytet Mikołaja Kopernika w Toruniu, 12.12.2025–09.01.2026",
+  "article.relacja-z-przebiegu-iii-edycji-konkursu-i-wystawy-pokonkursowej-najlepsze-dyplomy.abstract": "",
+  "article.relacja-z-przebiegu-iii-edycji-konkursu-i-wystawy-pokonkursowej-najlepsze-dyplomy.keywords": [],
+  "section.issue-3-2026.chronicle.title": "VI. Kronika",
+  "article.historia-jednej-plytki.title": "Historia jednej płytki. Ceramiczne posadzki z pałacu w Wilkanowie",
+  "article.historia-jednej-plytki.abstract": "",
+  "article.historia-jednej-plytki.keywords": [],
+  "article.inwentaryzacja-dokumentacja-konserwacja-i-rekonstrukcja.title": "Inwentaryzacja, dokumentacja, konserwacja i… rekonstrukcja? O działaniach pracowników Instytutu Sztuki PAN i Katedry Konserwacji i Restauracji Ceramiki i Szkła wrocławskiej ASP w Rzymie i Mentorelli",
+  "article.inwentaryzacja-dokumentacja-konserwacja-i-rekonstrukcja.abstract": "",
+  "article.inwentaryzacja-dokumentacja-konserwacja-i-rekonstrukcja.keywords": [],
+  "profile.status": "Aktywne",
+  "profile.frequency": "Dwurocznik",
+  "profile.formats": "Drukowana, elektroniczna",
+  "profile.languages": "Polski, angielski",
+  "profile.fees": "Nie",
+  "profile.type": "Naukowe",
+  "profile.discipline": "Sztuki plastyczne i konserwacja dzieł sztuki; nauki o sztuce",
+  "policy.body": [
+    {
+      "type": "p",
+      "children": [
+        "Czasopismo ",
+        {
+          "type": "strong",
+          "children": [
+            "„KonserwacjaWRO. Szkło. Witraż. Ceramika”"
+          ]
+        },
+        " dąży do tego, by stać się recenzowanym periodykiem naukowo-artystycznym, wydawanym przez Katedrę Konserwacji i Restauracji Ceramiki i Szkła Akademii Sztuk Pięknych im. Eugeniusza Gepperta we Wrocławiu. Redakcja prowadzi działalność wydawniczą zgodnie z zasadami rzetelności naukowej, przejrzystości procesu publikacyjnego oraz przestrzegania standardów etycznych obowiązujących w komunikacji naukowej."
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Polityka czasopisma określa podstawowe zasady funkcjonowania periodyku, cele wydawnicze oraz obowiązki autorów, recenzentów i członków redakcji. Jej celem jest zapewnienie wysokiej jakości publikowanych materiałów oraz wspieranie rozwoju badań nad dziedzictwem kulturowym związanym ze szkłem, ceramiką i witrażami."
+      ]
+    },
+    {
+      "type": "h2",
+      "children": [
+        "Misja i zakres"
+      ],
+      "id": "misja-i-zakres"
+    },
+    {
+      "type": "p",
+      "children": [
+        "Misją czasopisma ",
+        {
+          "type": "strong",
+          "children": [
+            "„KonserwacjaWRO. Szkło. Witraż. Ceramika”"
+          ]
+        },
+        " jest upowszechnianie wyników badań naukowych oraz wymiana doświadczeń z zakresu historii, technologii, konserwacji i restauracji szkła, ceramiki i witraży. Czasopismo stanowi forum współpracy badaczy, konserwatorów-restauratorów dzieł sztuki, muzealników, technologów, artystów oraz przedstawicieli innych dyscyplin zajmujących się ochroną i interpretacją dziedzictwa kulturowego."
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Publikowane są oryginalne artykuły naukowe, opracowania dotyczące badań oraz prac konserwatorskich i restauratorskich, komunikaty naukowe, recenzje oraz sprawozdania z wydarzeń naukowych i artystycznych. Redakcja dąży do prezentowania prac o wysokiej wartości merytorycznej, opartych na aktualnej wiedzy i zgodnych z dobrymi praktykami badawczymi i konserwatorskimi."
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Szczególne miejsce w profilu czasopisma zajmuje problematyka ochrony obiektów wykonanych ze szkła i ceramiki, a także witraży, obejmująca zagadnienia historii sztuki i rzemiosła, technologii materiałów, badań laboratoryjnych, metod konserwacji i restauracji, dokumentacji, profilaktyki konserwatorskiej oraz współczesnej twórczości artystycznej wykorzystującej te materiały."
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Czasopismo wspiera interdyscyplinarny charakter badań oraz współpracę środowiska akademickiego, instytucji kultury i konserwatorów-praktyków. Publikowane teksty mają służyć rozwojowi wiedzy, wymianie doświadczeń oraz popularyzacji dobrych praktyk w zakresie ochrony dziedzictwa kulturowego."
+      ]
+    }
+  ],
+  "ethics.body": [
+    {
+      "type": "h2",
+      "children": [
+        "Regulamin Etyki Publikacji i Postępowania w Przypadkach Nierzetelności"
+      ],
+      "id": "publication-ethics-title"
+    },
+    {
+      "type": "p",
+      "children": [
+        "Czasopismo naukowo-artystyczne “KonserwacjaWRO Szkło Witraż Ceramika”"
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Akademia Sztuk Pięknych im. Eugeniusza Gepperta we Wrocławiu"
+      ]
+    },
+    {
+      "type": "h3",
+      "children": [
+        "I. Postanowienia ogólne"
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "1. Cel i zakres"
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Niniejszy Regulamin określa zasady etyczne obowiązujące Autorów, Recenzentów, Redakcję i Wydawcę czasopisma „KonserwacjaWRO”. Ma na celu zapewnienie najwyższych standardów rzetelności naukowej i artystycznej, integralności procesu publikacyjnego oraz sprawnego i uczciwego postępowania w sytuacjach nierzetelnych praktyk publikacyjnych."
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "2. Standardy etyczne"
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "„KonserwacjaWRO” opiera swoje zasady na międzynarodowych standardach etyki publikacyjnej, w szczególności Code of Conduct and Best Practice Guidelines for Journal Editors oraz COPE Ethical Guidelines for Peer Reviewers, a także na dobrych praktykach edytorskich czasopism humanistycznych i artystycznych."
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "3. Zastosowanie"
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Regulamin ma zastosowanie na wszystkich etapach procesu publikacyjnego: zgłoszenia pracy, recenzji, decyzji redakcyjnych, publikacji oraz po publikacji."
+      ]
+    },
+    {
+      "type": "h3",
+      "children": [
+        "II. Zasady etyczne obowiązujące Autorów"
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "1. Rzetelność naukowo-artystyczna"
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Autor zobowiązany jest do:"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "prowadzenia badań lub analiz w sposób rzetelny, przejrzysty i obiektywny;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "przedstawiania interpretacji zgodnie z rzeczywistymi wynikami badań, analiz, materiałów źródłowych i dokumentacji;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "adekwatnego uzasadnienia twierdzeń oraz logicznego i wnikliwego uzasadnienia wniosków."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "2. Oryginalność i własność intelektualna"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Praca musi być oryginalna, nie może stanowić plagiatu ani autoplagatu (powielenia własnej, wcześniej opublikowanej pracy bez odpowiedniego oznaczenia)."
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "Niedopuszczalne jest przedstawianie cudzych treści, danych, pomysłów lub analiz jako własnych bez właściwego cytowania i uznania autorstwa źródła."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "3. Odpowiednie cytowanie i rzetelność źródeł"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Autor powinien cytować źródła, które miały istotny wpływ na jego pracę i tego wymagać będą normy wydawnicze czasopisma."
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "Cytowania muszą być dokładne, adekwatne do treści oraz zgodne z przyjętym stylem cytowania."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "4. Konflikt interesów"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Autorzy zobowiązani są ujawnić wszelkie potencjalne konflikty interesów (np. finansowe, zawodowe, osobiste), które mogłyby być interpretowane jako wpływające na obiektywność lub postrzeganie wyników i wniosków."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "5. Oświadczenia autorów"
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Zgłoszenie pracy do publikacji oznacza, że:"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "praca nie była wcześniej publikowana ani nie została złożona do innego wydawnictwa;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "wszyscy autorzy znają i akceptują ostateczną wersję tekstu;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "autorzy potwierdzają, że praca nie narusza praw autorskich osób trzecich;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "autorzy deklarują brak nierzetelnych praktyk (plagiat, ghostwriting, guest authorship)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "children": [
+        "III. Zasady dotyczące Recenzentów"
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "1. Obiektywność i poufność recenzji"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Recenzje mają charakter obiektywny, rzeczowy i merytoryczny oraz nie zawierają osobistych ocen o charakterze obraźliwym, niezwiązanych z jakością pracy Recenzowanego."
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "Recenzent zachowuje poufność co do treści recenzowanych tekstów i nie ujawnia ich osobom trzecim."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "2. Konflikt interesów recenzenta"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Recenzent nie powinien uczestniczyć w ocenie pracy, jeśli istnieje realny lub potencjalny konflikt interesów (np. współpraca z autorem, relacje prywatne lub zawodowe)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "3. Obowiązki recenzenta"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Recenzent informuje Redakcję o naruszeniach etycznych lub podejrzeniach nierzetelności, takich jak plagiat czy niewłaściwa lista autorów."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "children": [
+        "IV. Zasady dotyczące Redakcji i Wydawcy"
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "1. Niezależność i bezstronność"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Redakcja zobowiązuje się do podejmowania decyzji o publikacji wyłącznie na podstawie jakości merytorycznej i zgodności pracy z profilem tematycznym czasopisma."
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "Decyzje te są wolne od nacisków zewnętrznych, politycznych lub ekonomicznych."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "2. Odpowiedzialność za proces publikacyjny"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Redakcja odpowiada za prawidłowy przebieg procesu recenzyjnego oraz wdrożenie zasad etyki publikacyjnej."
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "W przypadku podejrzeń nierzetelności, Redakcja podejmuje działania wyjaśniające zgodne z niniejszym Regulaminem."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "3. Zapobieganie nierzetelności"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Redakcja podejmuje działania prewencyjne, takie jak korzystanie z systemów antyplagiatowych lub innych narzędzi weryfikacji oryginalności materiałów."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "children": [
+        "V. Procedury w przypadkach naruszenia etyki"
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "1. Zgłaszanie naruszeń"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Zarzuty dotyczące nierzetelności mogą zgłaszać autorzy, recenzenci, członkowie Redakcji i czytelnicy."
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "Zgłoszenia przyjmowane są na piśmie (e-mail: mma@asp.wroc.pl) i dokumentowane."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "2. Analiza i decyzje"
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "Po otrzymaniu zgłoszenia Redakcja analizuje sprawę i:"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "wzywa autora do wyjaśnienia wątpliwości;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "w razie potrzeby powołuje zewnętrznych ekspertów do oceny materiału;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "podejmuje decyzję o korekcie, sprostowaniu, erracie, wycofaniu lub odrzuceniu pracy."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "3. Sankcje"
+      ]
+    },
+    {
+      "type": "p",
+      "children": [
+        "W zależności od rodzaju naruszenia Redakcja może:"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "publikować erratę lub sprostowanie;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "wycofać artykuł z publikacji (w formie elektronicznej i/lub drukowanej);"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "poinformować instytucje afiliacyjne autora o stwierdzonych naruszeniach;"
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "w uzasadnionych przypadkach czasowo zawiesić możliwość publikowania."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h4",
+      "children": [
+        "4. Publiczne komunikaty"
+      ]
+    },
+    {
+      "type": "ul",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "W przypadku wycofania materiału Redakcja publikuje stosowną informację o powodzie tej decyzji i udokumentowanym naruszeniu."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "children": [
+        "VI. Postanowienia końcowe"
+      ]
+    },
+    {
+      "type": "ol",
+      "children": [
+        {
+          "type": "li",
+          "children": [
+            "Regulamin Etyki publikacji jest integralną częścią procesu wydawniczego „KonserwacjaWRO” i obowiązuje wszystkich uczestników procesu wydawniczego."
+          ]
+        },
+        " ",
+        {
+          "type": "li",
+          "children": [
+            "Redakcja zastrzega sobie prawo do okresowej aktualizacji Regulaminu w celu uwzględnienia nowych standardów etycznych i technicznych rozwiązań wspierających rzetelność publikacji."
+          ]
+        }
+      ]
+    }
+  ],
+  "institution.name": "Akademia Sztuk Pięknych im. Eugeniusza Gepperta we Wrocławiu",
+  "contact.department": "Katedra Konserwacji i Restauracji Ceramiki i Szkła",
+  "contact.intro": "W sprawach związanych z czasopismem prosimy o kontakt mailowy z redakcją."
+}

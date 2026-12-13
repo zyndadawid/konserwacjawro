@@ -1,13 +1,9 @@
-import DocumentDownload from "../components/ui/DocumentDownload";
-
+import { useTranslation } from 'react-i18next';
+import DocumentDownload from '../components/ui/DocumentDownload';
+import './pages.css';
 export default function AuthorGuidelines() {
-  return (
-    <main className="page">
-      <h1 className="page-title">Autorzy</h1>
-
-      <DocumentDownload href="/documents/KonserwacjaWro_dla autorów_2026.docx">
-        Pobierz wytyczne dla autorów
-      </DocumentDownload>
-    </main>
-  );
+  const { t } = useTranslation();
+  return <main className="page"><h1 className="page-title">{t('authors.title')}</h1>
+    <DocumentDownload documentId="author-guidelines">{t('download.guidelines')}</DocumentDownload>
+  </main>;
 }

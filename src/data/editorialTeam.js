@@ -1,20 +1,20 @@
 export const editorialTeamData = [
   {
-    role: "Redaktor Naczelny",
-    name: "dr hab. Michał Matuszczyk",
-    description: "konserwator-restaurator dzieł sztuki, Katedra Konserwacji i Restauracji Ceramiki i Szkła, Wydział Ceramiki i Szkła, Akademia Sztuk Pięknych im. Eugeniusza Gepperta we Wrocławiu",
-    photo: "/media/photos/matuszczyk.jpg",
+    "id": "person-001",
+    "personId": "person-001",
+    "descriptionKey": "editorialTeam.person-001.description",
+    "roleKey": "editorialTeam.person-001.role"
   },
   {
-    role: "Redaktor Naukowa",
-    name: "dr Maria Nitka",
-    description: "historyk sztuki, Katedra Konserwacji i Restauracji Ceramiki i Szkła, Wydział Ceramiki i Szkła, Akademia Sztuk Pięknych im. Eugeniusza Gepperta we Wrocławiu",
-    photo: "/media/photos/nitka.jpg",
+    "id": "person-002",
+    "personId": "person-002",
+    "descriptionKey": "editorialTeam.person-002.description",
+    "roleKey": "editorialTeam.person-002.role"
   },
   {
-    role: "Redaktor tekstów",
-    name: "mgr Barbara Jamska",
-    description: "historyk sztuki, Warszawa",
-    photo: "/media/photos/jamska.jpg",
-  },
+    "id": "person-003",
+    "personId": "person-003",
+    "descriptionKey": "editorialTeam.person-003.description",
+    "roleKey": "editorialTeam.person-003.role"
+  }
 ];

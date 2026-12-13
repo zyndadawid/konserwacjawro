@@ -1,22 +1,22 @@
 export const scientificBoardData = [
   {
-    name: "dr Barbara Banaś",
-    description: "Muzeum Narodowe we Wrocławiu",
-    photo: "/media/photos/banas.jpg",
+    "id": "person-004",
+    "personId": "person-004",
+    "descriptionKey": "scientificBoardData.person-004.description"
   },
   {
-    name: "dr hab. Jerzy J. Kunicki-Goldfinger",
-    description: "Instytut Chemii i Techniki Jądrowej, Warszawa",
-    photo: "/media/photos/goldfinger.jpg",
+    "id": "person-005",
+    "personId": "person-005",
+    "descriptionKey": "scientificBoardData.person-005.description"
   },
   {
-    name: "Dorota Janiszewska-Jakubiak",
-    description: "radca, Ministerstwo Kultury i Dziedzictwa Narodowego",
-    photo: "/media/photos/jakubiak.jpg",
+    "id": "person-006",
+    "personId": "person-006",
+    "descriptionKey": "scientificBoardData.person-006.description"
   },
   {
-    name: "dr Romana Motyl",
-    description: "Lviv Polytechnic National University",
-    photo: "/media/photos/motyl.jpg",
+    "id": "person-007",
+    "personId": "person-007",
+    "descriptionKey": "scientificBoardData.person-007.description"
   }
 ];

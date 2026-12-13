@@ -1,35 +1,21 @@
-import { NavLink } from "react-router-dom";
-import { footer } from "../../../data/footer";
-import "./footer.css";
+import { NavLink } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import { footerLinks } from '../../../data/footer';
+import { site } from '../../../data/site';
+import Content from '../../i18n/Content';
+import './footer.css';
 
 export default function Footer() {
-  return (
-    <footer className="footer">
-      <div className="container footer-inner">
-        <div className="footer-block">
-          <h4>{footer.journal}</h4>
-          <a href={footer.institution.url} className="footer-link">
-            {footer.institution.name}
-          </a>
-        </div>
-
-        <div className="footer-block">
-          <h4>Nawigacja</h4>
-          {footer.links.map((link) => (
-            <NavLink key={link.path} to={link.path} className="footer-link">
-              {link.label}
-            </NavLink>
-          ))}
-        </div>
-
-        <div className="footer-block">
-          <h4>Kontakt</h4>
-          <a href={`mailto:${footer.email}`} className="footer-link">
-            {footer.email}
-          </a>
-          <p>{footer.copyright}</p>
-        </div>
-      </div>
-    </footer>
-  );
+  const { t } = useTranslation();
+  return <footer className="footer"><div className="container footer-inner">
+    <div className="footer-block"><h4>{site.journal}</h4>
+      <a href={site.institutionUrl} className="footer-link"><Content contentKey={site.institutionKey} /></a>
+    </div>
+    <div className="footer-block"><h4>{t('footer.navigation')}</h4>
+      {footerLinks.map(link => <NavLink key={link.id} to={link.path} className="footer-link">{t(link.labelKey)}</NavLink>)}
+    </div>
+    <div className="footer-block"><h4>{t('nav.contact')}</h4>
+      <a href={`mailto:${site.email}`} className="footer-link">{site.email}</a><p>{site.copyright}</p>
+    </div>
+  </div></footer>;
 }

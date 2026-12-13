@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import { useState } from "react";
 import "./passwordGate.css";
 
@@ -5,10 +6,12 @@ const PROTECTION_ENABLED = import.meta.env.VITE_SITE_PROTECTION === "true";
 const PASSWORD = import.meta.env.VITE_SITE_PASSWORD;
 
 export default function PasswordGate({ children }) {
+  const { t } = useTranslation();
   const [input, setInput] = useState("");
-  const [unlocked, setUnlocked] = useState(
-    sessionStorage.getItem("site-unlocked") === "true",
-  );
+  const [unlocked, setUnlocked] = useState(() => {
+    try { return sessionStorage.getItem("site-unlocked") === "true"; }
+    catch { return false; }
+  });
 
   if (!PROTECTION_ENABLED) {
     return children;
@@ -17,11 +20,11 @@ export default function PasswordGate({ children }) {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    if (input === PASSWORD) {
-      sessionStorage.setItem("site-unlocked", "true");
+    if (PASSWORD && input === PASSWORD) {
+      try { sessionStorage.setItem("site-unlocked", "true"); } catch { /* unlock this tab in memory */ }
       setUnlocked(true);
     } else {
-      alert("Nieprawidłowe hasło.");
+      alert(t("gate.error"));
     }
   };
 
@@ -33,16 +36,17 @@ export default function PasswordGate({ children }) {
     <div className="password-overlay">
       <form className="password-box" onSubmit={handleSubmit}>
         <h1>KonserwacjaWRO</h1>
-        <p>Wersja robocza strony.</p>
+        <p>{t("gate.draft")}</p>
 
         <input
           type="password"
-          placeholder="Hasło"
+          placeholder={t("gate.password")}
+          aria-label={t("gate.password")}
           value={input}
           onChange={(e) => setInput(e.target.value)}
         />
 
-        <button type="submit">Wejdź</button>
+        <button type="submit">{t("gate.enter")}</button>
       </form>
     </div>
   );

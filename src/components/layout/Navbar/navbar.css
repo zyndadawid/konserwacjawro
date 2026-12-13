@@ -282,3 +282,10 @@ body {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
+.language-switcher { display: flex; gap: 4px; margin-left: auto; padding-left: 12px; flex-shrink: 0; }
+.language-switcher button { font: inherit; font-size: 13px; padding: 6px 8px; background: transparent; color: #222; border: 1px solid transparent; cursor: pointer; }
+.language-switcher button[aria-pressed="true"] { border-color: #866f3f; font-weight: 600; }
+.language-switcher button:disabled { opacity: .45; cursor: default; }
+.language-switcher button:focus-visible { outline: 2px solid #866f3f; outline-offset: 2px; }
+@media (max-width: 400px) { .menu-toggle { margin-left: 4px; } .language-switcher { padding-left: 4px; } }

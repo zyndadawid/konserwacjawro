@@ -1,3 +1,4 @@
+import PreviewNotice from "../i18n/PreviewNotice";
 import { Outlet } from "react-router-dom";
 import Navbar from "./Navbar/Navbar";
 import Footer from "./Footer/Footer";
@@ -10,6 +11,7 @@ export default function Layout() {
 
       <div className="container site-body">
         <div className="site-content">
+          <PreviewNotice />
           <Outlet />
         </div>
         <Footer />

@@ -1,13 +1,9 @@
-import DocumentDownload from "../components/ui/DocumentDownload";
-
+import { useTranslation } from 'react-i18next';
+import DocumentDownload from '../components/ui/DocumentDownload';
+import './pages.css';
 export default function ReviewForm() {
-  return (
-    <main className="page">
-      <h1 className="page-title">Formularz recenzji</h1>
-
-      <DocumentDownload href="/documents/Formularz_recenzji_KONSERWACJAWRO.doc">
-        Pobierz formularz recenzji
-      </DocumentDownload>
-    </main>
-  );
+  const { t } = useTranslation();
+  return <main className="page"><h1 className="page-title">{t('nav.reviewForm')}</h1>
+    <DocumentDownload documentId="review-form">{t('download.review')}</DocumentDownload>
+  </main>;
 }

@@ -1,49 +1,49 @@
 export const rewieverLists = [
   {
-    slug: "2022",
-    number: 1,
-    year: 2022,
-    rewievers: [
-      "prof. dr hab. Jacek Matusewicz",
-      "dr hab. Piotr Niemcewicz, prof. UMK",
-    ],
+    "slug": "2022",
+    "number": 1,
+    "year": 2022,
+    "reviewerIds": [
+      "person-008",
+      "person-009"
+    ]
   },
   {
-    slug: "2024",
-    number: 2,
-    year: 2024,
-    rewievers: [
-      "prof. dr hab. Elżbieta Basiul",
-      "dr Magdalena Furmanik-Kowalska",
-      "dr hab. Jerzy J. Kunicki-Goldfinger",
-      "prof. dr hab. Aleksandra Lipińska",
-      "dr Romana Motyl",
-      "dr hab. Piotr Niemcewicz, prof. UMK",
-      "prof. dr hab. Justyna Olszewska-Świetlik",
-      "dr Barbara Stolpiak",
-      "dr Joanna Utzig",
-    ],
+    "slug": "2024",
+    "number": 2,
+    "year": 2024,
+    "reviewerIds": [
+      "person-010",
+      "person-011",
+      "person-005",
+      "person-012",
+      "person-007",
+      "person-009",
+      "person-013",
+      "person-014",
+      "person-015"
+    ]
   },
   {
-    slug: "2026",
-    number: 3,
-    year: 2026,
-    rewievers: [
-      "dr Aleksandra Gralińska-Grubecka",
-      "dr hab. Ewa Klekot, prof. Uniwersytetu SWPS",
-      "dr hab. Małgorzata Korpała, prof. PANS w Nysie",
-      "prof. dr hab. Jakub Lewicki",
-      "prof. dr hab. Jadwiga Łukaszewicz",
-      "prof. dr hab. Jacek Martusewicz",
-      "dr hab. Piotr Niemcewicz, prof. UMK",
-      "prof. dr hab. Justyna Olszewska-Świetlik",
-      "dr Piotr Owczarek",
-      "dr Sylwia Siemianowska",
-      "dr Barbara Stolpiak",
-      "dr Marek Wawrzkiewicz",
-      "dr Mariusz Wrona",
-      "dr Agnieszka Zambrzycka",
-      "dr Anna Zaręba",
-    ],
-  },
+    "slug": "2026",
+    "number": 3,
+    "year": 2026,
+    "reviewerIds": [
+      "person-016",
+      "person-017",
+      "person-018",
+      "person-019",
+      "person-020",
+      "person-021",
+      "person-009",
+      "person-013",
+      "person-022",
+      "person-023",
+      "person-014",
+      "person-024",
+      "person-025",
+      "person-026",
+      "person-027"
+    ]
+  }
 ];

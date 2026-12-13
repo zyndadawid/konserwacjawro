@@ -7,11 +7,16 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.mjs",
+    "i18n:check": "node scripts/translations.mjs",
+    "i18n:release-check": "node scripts/translations.mjs --require-complete"
   },
   "dependencies": {
+    "i18next": "^27.2.12",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
+    "react-i18next": "^18.0.3",
     "react-router-dom": "^7.17.0"
   },
   "devDependencies": {
